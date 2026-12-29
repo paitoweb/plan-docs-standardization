@@ -8,7 +8,7 @@ This is a reusable [agent skill](https://docs.claude.com) that implements the do
 
 The canonical method (the docs model, the audit, the traceability rules) is **agent-agnostic**. Only *delivery* varies per agent — where the always-on instruction lives and how the skill package is hosted. The skill detects which agent(s) your repo uses and adapts automatically.
 
-📖 **Read the full article about the Docs-First method:** [Link to article]
+📖 **Read the full article about the Docs-First method:** [Link to article](https://medium.com/@fabricio_12873/docs-first-ai-development-method-34dad91e40b5)
 
 ## Why documentation-first?
 
